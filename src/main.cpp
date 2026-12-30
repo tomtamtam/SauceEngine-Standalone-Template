@@ -15,7 +15,7 @@ int main()
     Sauce::TransformComponent transform;
     transform.Translation = { 0, -2, 4 };
     Sauce::Camera cam { runtime->GetNewDefaultCam() };
-    Sauce::Shader shader {"Default.glsl"};
+    Sauce::Shader shader { "./res/shaders/Default.glsl" };
 
     runtime->renderer->SetShader(shader);
 
