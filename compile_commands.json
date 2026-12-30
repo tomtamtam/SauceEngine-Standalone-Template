@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/tom/dev/sauce-standalone/build",
+  "command": "/usr/bin/c++  -I/home/tom/dev/sauce-standalone/Code -I/usr/include/SauceEngine -I/usr/include/SauceEngine/vendor -std=gnu++26 -o CMakeFiles/default-project.dir/src/main.cpp.o -c /home/tom/dev/sauce-standalone/src/main.cpp",
+  "file": "/home/tom/dev/sauce-standalone/src/main.cpp",
+  "output": "CMakeFiles/default-project.dir/src/main.cpp.o"
+}
+]
