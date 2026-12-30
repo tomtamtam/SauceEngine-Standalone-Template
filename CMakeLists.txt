@@ -1,7 +1,7 @@
 
 cmake_minimum_required(VERSION 3.20)
 
-set(PROJECT "default-project")
+set(PROJECT "sauce-standalone-template")
 set(LIB_PATH "/usr/lib/libSauceEngine.so")
 set(INCLUDE_PATH "/usr/include/SauceEngine")
 
