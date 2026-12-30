@@ -8,14 +8,14 @@
 
 int main()
 {
-    auto runtime =std::make_shared<Sauce::StandaloneRuntime>();
+    auto runtime { std::make_shared<Sauce::StandaloneRuntime>() };
     runtime->renderer->InitWindow("Standalone", 800, 800, runtime->inputSystem);
     runtime->InitAssetSystem();
 
     Sauce::TransformComponent transform;
-    transform.Translation = {0, -2, 4};
-    Sauce::Camera cam = runtime->GetNewDefaultCam();
-    Sauce::Shader shader = {"Default.glsl"};
+    transform.Translation = { 0, -2, 4 };
+    Sauce::Camera cam { runtime->GetNewDefaultCam() };
+    Sauce::Shader shader {"Default.glsl"};
 
     runtime->renderer->SetShader(shader);
 
@@ -23,7 +23,7 @@ int main()
     {
         runtime->BeginFrame();
 
-        glm::vec3 move;
+        glm::vec3 move { 0 };
         if(runtime->inputSystem->GetKeyDown(KEY_W))
         {
             move.z = 1;
